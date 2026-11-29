@@ -65,7 +65,10 @@
 ### 🏆 Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=masuzu2&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=masuzu2&theme=tokyonight" width="24%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=masuzu2&theme=tokyonight" width="24%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=masuzu2&theme=tokyonight" width="24%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=masuzu2&theme=tokyonight" width="24%"/>
 </div>
 
 ---
