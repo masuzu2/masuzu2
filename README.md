@@ -26,6 +26,12 @@ $ cat /etc/stack
   </a>
 </div>
 
+### `root@mxsuzu:~# tail -f /var/log/spotify`
+
+<div align="center">
+  <img src="https://lanyard.cnrad.dev/api/424943495103512587?theme=dark&hideProfile=true&hideStatus=true&hideActivity=true&hideBadges=true&spotify=true" alt="Spotify now playing" width="420"/>
+</div>
+
 ---
 
 ### `root@mxsuzu:~# tail -f /var/log/stats`
@@ -34,6 +40,12 @@ $ cat /etc/stack
   <img src="https://github-readme-stats.vercel.app/api?username=masuzu2&show_icons=true&hide_border=true&hide_title=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9" height="155"/>
   &nbsp;&nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=masuzu2&layout=compact&hide_border=true&langs_count=6&bg_color=0D1117&title_color=00FF41&text_color=c9d1d9" height="155"/>
+</div>
+
+### `root@mxsuzu:~# uptime --streak`
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=masuzu2&hide_border=true&background=0D1117&ring=00FF41&fire=00C853&currStreakLabel=00FF41&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&topLabels=c9d1d9" height="150"/>
 </div>
 
 <br/>
