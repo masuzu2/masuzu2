@@ -18,18 +18,6 @@ $ cat /etc/stack
 
 ---
 
-### `root@mxsuzu:~# ls ./projects`
-
-**⚙️ [Masuzu-WinOpt](https://github.com/masuzu2/Masuzu-WinOpt)** — Windows gaming & power optimization suite. WPF + .NET 8, ~100 registry tweaks, empirical per-machine auto-tuning, per-game profiles for FiveM / Valorant / CS2 / Apex. `C#`
-
-**🚀 [FLUX Launcher](https://github.com/masuzu2/flux-launcher-update)** — FiveM game launcher with a self-replacing update system: silent installer updates, CDN + GitHub fallback channels. `Electron` `Node.js`
-
-**🧠 [BrainBoard](https://github.com/masuzu2/brainboard)** — Real-time multiplayer whiteboard with AI: sketch-to-code, text-to-diagram, board summarization. `Next.js 16` `tldraw 5` `Claude`
-
-**🛒 [Cartify](https://github.com/masuzu2/cartify)** — Single-page online store: 2 languages, PWA, dark mode, admin dashboard. Student project @ SPU SIT. `PWA` `HTML/CSS/JS`
-
----
-
 ### `root@mxsuzu:~# tail -f /var/log/stats`
 
 <div align="center">
