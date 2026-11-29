@@ -26,12 +26,6 @@ $ cat /etc/stack
   </a>
 </div>
 
-### `root@mxsuzu:~# tail -f /var/log/spotify`
-
-<div align="center">
-  <img src="https://lanyard.cnrad.dev/api/424943495103512587?theme=dark&hideProfile=true&hideStatus=true&hideActivity=true&hideBadges=true&spotify=true" alt="Spotify now playing" width="420"/>
-</div>
-
 ---
 
 ### `root@mxsuzu:~# tail -f /var/log/stats`
