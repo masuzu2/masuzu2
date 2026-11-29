@@ -12,6 +12,11 @@
 <img src="https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%B7-Thailand-EC4899?style=flat-square&labelColor=0D1117"/>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 
+<br/><br/>
+
+<!-- rendered by React (react-dom/server) from scripts/readme-card -->
+<img src="https://raw.githubusercontent.com/masuzu2/masuzu2/main/assets/profile-card.svg" width="100%" alt="React-rendered profile card"/>
+
 </div>
 
 ---
