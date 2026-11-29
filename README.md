@@ -1,15 +1,26 @@
-# Mxsuzu
+# Hi there 👋, My name is [ Mxsuzu ]
 
-**Full Stack Developer** — Thailand 🇹🇭
+### 🧑‍💻 </ Profile >
 
-I build Windows optimization tools, game utilities & web apps —
-things that make the machine faster and the user's life easier.
+```js
+let me = {
+  name: "Mxsuzu",
+  role: "Full Stack Developer",
+  location: "Thailand 🇹🇭",
+  stack: ["React", "Next.js", "TypeScript", "Node.js", "Python", "Vue"],
+  building: [
+    "Windows optimization tools",
+    "game utilities",
+    "web apps"
+  ],
+  motto: "things that make the machine faster and the user's life easier",
+  status: "open to collaborate ✨"
+}
 
-**Stack** — React · Next.js · TypeScript · Node.js · Python · Vue
+console.log(me)
+```
 
----
-
-### Projects
+### 🚀 </ Projects >
 
 **⚙️ [Masuzu-WinOpt](https://github.com/masuzu2/Masuzu-WinOpt)**
 Windows gaming & power optimization suite. WPF + .NET 8, ~100 registry tweaks, empirical per-machine auto-tuning, per-game profiles for FiveM / Valorant / CS2 / Apex. `C#`
@@ -23,9 +34,7 @@ Real-time multiplayer whiteboard with AI superpowers — sketch-to-code, text-to
 **🛒 [Cartify](https://github.com/masuzu2/cartify)**
 Single-page online store — 2 languages, PWA, dark mode, admin dashboard. Student project @ SPU SIT. `PWA` `HTML/CSS/JS`
 
----
-
-### Stats
+### 📊 </ Stats >
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=masuzu2&show_icons=true&hide_border=true&hide_title=true&count_private=true&rank_icon=github&bg_color=0000&title_color=ffffff&text_color=8b949e&icon_color=58a6ff" height="150"/>
@@ -35,4 +44,10 @@ Single-page online store — 2 languages, PWA, dark mode, admin dashboard. Stude
 
 ---
 
-💬 Open to collaborate on tools & game utilities.
+<p align="center">
+  <img src="https://count.getloli.com/get/@mxsuzu?theme=rule34" alt="visitor count"/>
+</p>
+
+<p align="center">
+  <sub>💬 open to collaborate on tools &amp; game utilities &lt;3</sub>
+</p>
