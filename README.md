@@ -10,6 +10,7 @@
 <img src="https://komarev.com/ghpvc/?username=masuzu2&style=flat-square&color=7C3AED&labelColor=0D1117&label=VIEWS"/>
 <img src="https://img.shields.io/github/followers/masuzu2?style=flat-square&color=06B6D4&labelColor=0D1117&label=FOLLOWERS"/>
 <img src="https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%B7-Thailand-EC4899?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 
 </div>
 
@@ -18,7 +19,7 @@
 ### ⚡ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,vue,react,html,css,nodejs,git,github,vscode,figma&theme=dark&perline=12"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,vue,html,css,nodejs,python,git,github,vscode,figma&theme=dark&perline=7"/>
 </div>
 
 ---
