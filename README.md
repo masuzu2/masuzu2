@@ -8,39 +8,73 @@
 
 <br/>
 
-```
-🧠  Full Stack Developer  |  🔧 Builder of useful tools  
-```
+<img src="https://komarev.com/ghpvc/?username=masuzu2&style=for-the-badge&color=7C3AED&labelColor=0D1117&label=PROFILE+VIEWS"/>
+&nbsp;
+<img src="https://img.shields.io/badge/focus-Windows%20tools%20%C2%B7%20web%20apps%20%C2%B7%20automation-06B6D4?style=for-the-badge&labelColor=0D1117"/>
+&nbsp;
+<img src="https://img.shields.io/github/followers/masuzu2?style=for-the-badge&color=EC4899&labelColor=0D1117&label=FOLLOWERS"/>
 
-<br/>
+</div>
 
 ---
 
 ### ⚡ Tech Stack
 
-<p>
+<div align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,vue,react,html,css,nodejs,git,github,vscode,figma&theme=dark&perline=6"/>
-</p>
+</div>
+
+---
+
+### 🚀 Featured Projects
+
+<div align="center">
+  <a href="https://github.com/masuzu2/Masuzu-WinOpt">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=masuzu2&repo=Masuzu-WinOpt&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=e2e8f0&icon_color=06B6D4" width="46%"/>
+  </a>
+  <a href="https://github.com/masuzu2/brainboard">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=masuzu2&repo=brainboard&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=e2e8f0&icon_color=06B6D4" width="46%"/>
+  </a>
+  <br/>
+  <a href="https://github.com/masuzu2/NexusTube">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=masuzu2&repo=NexusTube&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=e2e8f0&icon_color=06B6D4" width="46%"/>
+  </a>
+  <a href="https://github.com/masuzu2/cartify">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=masuzu2&repo=cartify&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=e2e8f0&icon_color=06B6D4" width="46%"/>
+  </a>
+</div>
 
 ---
 
 ### 📊 GitHub Stats
 
-<p align="center">
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=masuzu2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=7C3AED&icon_color=06B6D4&text_color=e2e8f0" height="170"/>
   &nbsp;&nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=masuzu2&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=0D1117&title_color=7C3AED&text_color=e2e8f0" height="170"/>
-</p>
+</div>
 
-<p align="center">
+<br/>
+
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=masuzu2&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=EC4899&currStreakLabel=06B6D4" height="170"/>
-</p>
+</div>
+
+---
+
+### 🏆 Achievements
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=masuzu2&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%"/>
+</div>
 
 ---
 
 ### 📈 Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=masuzu2&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7C3AED&line=06B6D4&point=EC4899&area=true&area_color=7C3AED)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=masuzu2&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7C3AED&line=06B6D4&point=EC4899&area=true&area_color=7C3AED" width="100%"/>
+</div>
 
 ---
 
@@ -68,6 +102,8 @@
   </tr>
 </table>
 
+> 💡 *I like building Windows optimization tools, game utilities, and launchers —
+> things that make the machine faster and the user's life easier.*
 
 ---
 
@@ -81,12 +117,9 @@
 
 ---
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=masuzu2&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/masuzu2?style=for-the-badge&color=06B6D4&labelColor=0D1117&label=FOLLOWERS"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:06B6D4&height=120&section=footer" width="100%"/>
-
+<div align="center">
+  <br/>
+  <img src="https://img.shields.io/badge/%F0%9F%92%AC-Open%20to%20collaborate%20on%20tools%20%26%20game%20utilities-7C3AED?style=for-the-badge&labelColor=0D1117"/>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:06B6D4&height=120&section=footer" width="100%"/>
 </div>
