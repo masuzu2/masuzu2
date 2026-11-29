@@ -18,6 +18,16 @@ $ cat /etc/stack
 
 ---
 
+### `root@mxsuzu:~# netstat --discord`
+
+<div align="center">
+  <a href="https://discord.com/users/424943495103512587">
+    <img src="https://lanyard.cnrad.dev/api/424943495103512587?theme=dark&animated=true" alt="Discord presence" width="420"/>
+  </a>
+</div>
+
+---
+
 ### `root@mxsuzu:~# tail -f /var/log/stats`
 
 <div align="center">
