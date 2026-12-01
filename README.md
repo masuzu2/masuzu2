@@ -6,38 +6,18 @@
 
 </div>
 
-### `root@mxsuzu:~# locale -a`
-
-<div align="center">
-
-[<img src="https://img.shields.io/badge/%24_lang-en_US-00FF41?style=flat-square&labelColor=0D1117" alt="English"/>](#-english)&nbsp;
-[<img src="https://img.shields.io/badge/%24_lang-th_TH-00C853?style=flat-square&labelColor=0D1117" alt="ไทย"/>](#-thai)
-
-</div>
-
-<a id="-english"></a>
-
 ```bash
 $ whoami
 > Mxsuzu — Full Stack Developer @ Thailand 🇹🇭
 > builds Windows optimization tools, game utilities & web apps
 > things that make the machine faster and the user's life easier
-
-$ cat /etc/stack
-> [ "React", "Next.js", "TypeScript", "Node.js", "Python", "Vue", "Lua", "C#", "SQL" ]
 ```
 
-<a id="-thai"></a>
-
-```bash
-$ whoami --th
-> Mxsuzu — นักพัฒนา Full Stack จากเมืองไทย 🇹🇭
-> สร้างเครื่องมือจัดจ๊อบ Windows, ยูทิลเกม และเว็บแอป
-> ของที่ทำให้เครื่องไวขึ้น และชีวิตคนใช้สบายขึ้น
-
-$ cat /etc/stack
-> [ "React", "Next.js", "TypeScript", "Node.js", "Python", "Vue", "Lua", "C#", "SQL" ]
-```
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,vue,lua,cs,mysql&theme=dark" alt="Tech stack"/>
+  </a>
+</div>
 
 ---
 
