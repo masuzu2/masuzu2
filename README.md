@@ -24,7 +24,7 @@ $ whoami
 > things that make the machine faster and the user's life easier
 
 $ cat /etc/stack
-> [ "React", "Next.js", "TypeScript", "Node.js", "Python", "Vue" ]
+> [ "React", "Next.js", "TypeScript", "Node.js", "Python", "Vue", "Lua", "C#", "SQL" ]
 ```
 
 <a id="-thai"></a>
@@ -36,7 +36,7 @@ $ whoami --th
 > ของที่ทำให้เครื่องไวขึ้น และชีวิตคนใช้สบายขึ้น
 
 $ cat /etc/stack
-> [ "React", "Next.js", "TypeScript", "Node.js", "Python", "Vue" ]
+> [ "React", "Next.js", "TypeScript", "Node.js", "Python", "Vue", "Lua", "C#", "SQL" ]
 ```
 
 ---
