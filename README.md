@@ -15,7 +15,7 @@ $ whoami
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,vue,lua,cs,mysql&theme=dark" alt="Tech stack"/>
+    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,vue,lua,cs,mysql,rust,java&theme=dark" alt="Tech stack"/>
   </a>
 </div>
 
