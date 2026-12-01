@@ -6,11 +6,34 @@
 
 </div>
 
+### `root@mxsuzu:~# locale -a`
+
+<div align="center">
+
+[<img src="https://img.shields.io/badge/%24_lang-en_US-00FF41?style=flat-square&labelColor=0D1117" alt="English"/>](#-english)&nbsp;
+[<img src="https://img.shields.io/badge/%24_lang-th_TH-00C853?style=flat-square&labelColor=0D1117" alt="ไทย"/>](#-thai)
+
+</div>
+
+<a id="-english"></a>
+
 ```bash
 $ whoami
 > Mxsuzu — Full Stack Developer @ Thailand 🇹🇭
 > builds Windows optimization tools, game utilities & web apps
 > things that make the machine faster and the user's life easier
+
+$ cat /etc/stack
+> [ "React", "Next.js", "TypeScript", "Node.js", "Python", "Vue" ]
+```
+
+<a id="-thai"></a>
+
+```bash
+$ whoami --th
+> Mxsuzu — นักพัฒนา Full Stack จากเมืองไทย 🇹🇭
+> สร้างเครื่องมือจัดจ๊อบ Windows, ยูทิลเกม และเว็บแอป
+> ของที่ทำให้เครื่องไวขึ้น และชีวิตคนใช้สบายขึ้น
 
 $ cat /etc/stack
 > [ "React", "Next.js", "TypeScript", "Node.js", "Python", "Vue" ]
@@ -39,7 +62,7 @@ $ cat /etc/stack
 ### `root@mxsuzu:~# uptime --streak`
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=masuzu2&hide_border=true&background=0D1117&ring=00FF41&fire=00C853&currStreakLabel=00FF41&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&topLabels=c9d1d9" height="150"/>
+  <img src="https://streak-stats.demolab.com?user=masuzu2&hide_border=true&background=0D1117&ring=00FF41&fire=00C853&currStreakLabel=00FF41&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&topLabels=8b949e" height="150"/>
 </div>
 
 <br/>
